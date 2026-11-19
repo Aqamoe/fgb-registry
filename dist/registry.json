@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-11-17T21:04:01.981Z",
+  "generatedAt": "2026-11-19T20:46:36.170Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -54,7 +54,7 @@
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
-      "updatedAt": "2026-11-02T11:10:50Z",
+      "updatedAt": "2026-11-19T19:16:03Z",
       "latest": {
         "version": "0.2.0",
         "channel": "stable",
@@ -153,7 +153,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:11Z",
-      "updatedAt": "2026-11-05T15:40:59Z",
+      "updatedAt": "2026-11-19T19:10:30Z",
       "latest": {
         "version": "0.1.1",
         "channel": "stable",
@@ -250,7 +250,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:44Z",
-      "updatedAt": "2026-11-02T12:33:41Z",
+      "updatedAt": "2026-11-19T19:11:24Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -333,7 +333,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:34:11Z",
-      "updatedAt": "2026-11-02T09:32:53Z",
+      "updatedAt": "2026-11-19T19:15:47Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -417,7 +417,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:34:05Z",
-      "updatedAt": "2026-11-02T09:32:47Z",
+      "updatedAt": "2026-11-19T19:15:57Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -501,7 +501,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:43Z",
-      "updatedAt": "2026-11-02T11:14:32Z",
+      "updatedAt": "2026-11-19T18:56:36Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -585,7 +585,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-11-02T13:02:33Z",
+      "updatedAt": "2026-11-19T19:15:17Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -670,7 +670,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-11-02T13:02:33Z",
+      "updatedAt": "2026-11-19T19:15:17Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -753,7 +753,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:35:19Z",
-      "updatedAt": "2026-11-02T12:33:52Z",
+      "updatedAt": "2026-11-19T19:15:27Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -837,7 +837,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T10:30:51Z",
-      "updatedAt": "2026-11-02T10:26:42Z",
+      "updatedAt": "2026-11-19T19:15:32Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -921,7 +921,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:58Z",
-      "updatedAt": "2026-11-02T11:14:51Z",
+      "updatedAt": "2026-11-19T19:15:38Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1005,7 +1005,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:52Z",
-      "updatedAt": "2026-11-02T11:14:42Z",
+      "updatedAt": "2026-11-19T19:15:43Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1089,7 +1089,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:39:10Z",
-      "updatedAt": "2026-11-02T09:37:20Z",
+      "updatedAt": "2026-11-19T19:15:52Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1172,7 +1172,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:46Z",
-      "updatedAt": "2026-11-02T12:33:29Z",
+      "updatedAt": "2026-11-19T19:13:13Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1257,7 +1257,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:19Z",
-      "updatedAt": "2026-11-02T11:15:01Z",
+      "updatedAt": "2026-11-19T19:15:22Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1340,7 +1340,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:21Z",
-      "updatedAt": "2026-11-02T12:33:17Z",
+      "updatedAt": "2026-11-19T19:12:22Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
