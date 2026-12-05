@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T12:54:10.980Z",
+  "generatedAt": "2026-12-05T20:40:42.607Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -50,7 +50,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 60,
+        "downloads": 69,
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
@@ -64,7 +64,7 @@
         "size": 99102,
         "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
         "abiVersion": 2,
-        "downloads": 60,
+        "downloads": 69,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
       },
@@ -78,7 +78,7 @@
           "size": 99102,
           "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
           "abiVersion": 2,
-          "downloads": 60,
+          "downloads": 69,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
         },
@@ -149,7 +149,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 9,
+        "downloads": 13,
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:11Z",
@@ -163,7 +163,7 @@
         "size": 177031,
         "sha256": "bb2a194c7f5203ef1fc26df9d39e57c2fd1da88740416010403ed536cf26d1d9",
         "abiVersion": 2,
-        "downloads": 0,
+        "downloads": 3,
         "notes": "## What's Changed\n* chore: 升级 SDK 到 1.2.0 by @github-actions[bot] in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.1...v0.1.4",
         "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.4"
       },
@@ -177,7 +177,7 @@
           "size": 177031,
           "sha256": "bb2a194c7f5203ef1fc26df9d39e57c2fd1da88740416010403ed536cf26d1d9",
           "abiVersion": 2,
-          "downloads": 0,
+          "downloads": 3,
           "notes": "## What's Changed\n* chore: 升级 SDK 到 1.2.0 by @github-actions[bot] in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.1...v0.1.4",
           "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.4"
         },
@@ -190,7 +190,7 @@
           "size": 148545,
           "sha256": "fc3ad1016a80d87d877d20b8d5d8677e40675553626a2b3aa7ba25e05b63e4d8",
           "abiVersion": 2,
-          "downloads": 4,
+          "downloads": 5,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.1"
         },
