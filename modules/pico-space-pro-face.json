@@ -1,0 +1,36 @@
+{
+  "id": "com.fgbbridge.pico-space-pro-face",
+  "name": "PICO Space Pro Face",
+  "author": {
+    "name": "Aqamoe (光水)",
+    "url": "https://github.com/Aqamoe"
+  },
+  "repo": "Aqamoe/FGB-PICOSpaceProModule",
+  "homepage": "https://github.com/Aqamoe/FGB-PICOSpaceProModule",
+  "license": "Apache-2.0",
+  "summary": "PICO Space Pro 面捕，直接读 PICO 互联的 UDP 数据；映射按透传取向调校：皱眉线性、微笑左右对称、唇形连续过渡。",
+  "description": "直接接收 **PICO 互联（PICO Connect）** 发出的 UDP 面捕数据，输出 Unified Expressions 表情、睁眼度与逐眼方向。52 个 ARKit 系数映射到 58 个形状，整条链路都在 FaceGaze Bridge 内完成，不注入任何进程。\n\n与同作者的 `FGB-PicoFaceModule`（PICO 4 取向）相比，本模块只改了三处映射：\n\n- **皱眉线性**：不再按 `JawOpen` 折半、也不按 `MouthRollLower` 放大，系数直接透传。\n- **微笑左右同构**：左侧嘴角斜拉不再多减一次 `MouthRollLower`。\n- **唇形连续化**：把 `pucker > 0.3` 的硬开关换成 smoothstep 加权的 Funnel/Pucker 交叉淡化 —— 两端行为不变，中间没有台阶，也不会同时把两个出口拉满。\n\n鼓腮仍按嘴角偏移叠到被拉开的那一侧，其余通道与兄弟模块一致。",
+  "usage": "1. 在 PICO 互联「设置 → 表情模拟」里把模式切换为「兼容 VRCFT」（这是互联自己的选项名）。2. 戴上头显进入 SteamVR 串流界面 —— PICO 互联只在 SteamVR 会话建立后才打开面捕通道，仅连上互联或只在桌面启动 SteamVR 都不会有数据。3. 29765/29763 需空闲：如果还开着其它 PICO 面捕接收端，先关掉它。4. 在「模块」页把本模块设为启动并重启引擎；进入 SteamVR 串流界面后，模块卡片才会显示活跃。",
+  "capabilities": ["expression", "eyes"],
+  "defaultRole": "expression",
+  "requires": {
+    "abi": 2,
+    "os": ["windows"],
+    "arch": ["x64"]
+  },
+  "tags": ["pico", "pico-space-pro", "face-tracking", "udp", "raw"],
+  "entry": "pico-space-pro-face.dll",
+  "icon": "module/icon.svg",
+  "iconBranch": "main",
+  "tagPrefix": "v",
+  "assetPattern": "^pico-space-pro-face-.*\\.zip$",
+  "featured": false,
+  "verified": false,
+  "i18n": {
+    "en": {
+      "summary": "PICO Space Pro face tracking straight from PICO Connect over UDP, tuned for raw passthrough: linear frown, symmetric smile, continuous funnel/pucker crossfade.",
+      "description": "Reads the UDP face-tracking stream PICO Connect already sends and outputs Unified Expressions shapes, eye openness and per-eye gaze. 52 ARKit coefficients map to 58 shapes, entirely inside FaceGaze Bridge — no process injection.\n\nCompared with the author's PICO 4-oriented `FGB-PicoFaceModule`, only three mapping rules change: frown passes through linearly (no halving while the jaw opens, no boost from lower-lip roll), smile is symmetric (the left corner slant no longer subtracts `MouthRollLower` twice), and the lip funnel/pucker switch became a smoothstep crossfade with identical endpoints and no double-driving. Cheek puff still routes to the opposite cheek on a clear mouth shift; every other channel matches the sibling module.",
+      "usage": "1. In PICO Connect, set Expression Simulation to the VRCFT-compatible mode (that is PICO's own option name). 2. Put on the headset and enter the SteamVR streaming view — PICO Connect only opens the face-tracking channel once a SteamVR session exists, so merely connecting PICO Connect or launching SteamVR on the desktop produces no data. 3. Ports 29765/29763 must be free; close any other PICO face-tracking receiver. 4. Enable the module on the Modules page and restart the engine; the card turns active once you are inside a SteamVR session."
+    }
+  }
+}
