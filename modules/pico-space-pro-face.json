@@ -24,8 +24,8 @@
   "iconBranch": "main",
   "tagPrefix": "v",
   "assetPattern": "^pico-space-pro-face-.*\\.zip$",
-  "featured": false,
-  "verified": false,
+  "featured": true,
+  "verified": true,
   "i18n": {
     "en": {
       "summary": "PICO Space Pro face tracking straight from PICO Connect over UDP, tuned for raw passthrough: linear frown, symmetric smile, continuous funnel/pucker crossfade.",
