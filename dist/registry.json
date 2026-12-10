@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T03:19:12.241Z",
+  "generatedAt": "2026-12-10T23:04:33.101Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -50,7 +50,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 128,
+        "downloads": 137,
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
@@ -64,7 +64,7 @@
         "size": 99102,
         "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
         "abiVersion": 2,
-        "downloads": 128,
+        "downloads": 137,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
       },
@@ -78,7 +78,7 @@
           "size": 99102,
           "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
           "abiVersion": 2,
-          "downloads": 128,
+          "downloads": 137,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
         },
@@ -144,7 +144,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 42,
+        "downloads": 52,
         "stars": 1
       },
       "publishedAt": "2026-12-07T18:37:07Z",
@@ -158,7 +158,7 @@
         "size": 99677,
         "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
         "abiVersion": 2,
-        "downloads": 38,
+        "downloads": 48,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
       },
@@ -172,7 +172,7 @@
           "size": 99677,
           "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
           "abiVersion": 2,
-          "downloads": 38,
+          "downloads": 48,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
         },
@@ -353,7 +353,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 5,
+        "downloads": 6,
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:44Z",
@@ -367,7 +367,7 @@
         "size": 88636,
         "sha256": "e3720768c389352f7b484477cfa6a57073f390dd42825cfe79067ceec75eb5e5",
         "abiVersion": 2,
-        "downloads": 5,
+        "downloads": 6,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-VirtualDesktopModule/commits/v0.1.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-VirtualDesktopModule/releases/tag/v0.1.0"
       },
@@ -381,7 +381,7 @@
           "size": 88636,
           "sha256": "e3720768c389352f7b484477cfa6a57073f390dd42825cfe79067ceec75eb5e5",
           "abiVersion": 2,
-          "downloads": 5,
+          "downloads": 6,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-VirtualDesktopModule/commits/v0.1.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-VirtualDesktopModule/releases/tag/v0.1.0"
         }
@@ -391,6 +391,90 @@
           "summary": "Virtual Desktop face tracking read straight from its BodyState shared memory — no VRCFT.",
           "description": "Consumes the VirtualDesktop.BodyState mapping and event (bare names confirmed against .NET's OpenFileMapping behaviour, no invented prefix). FaceState is 360 bytes with neither version nor counter, so two-snapshot comparison guards torn reads and lengths are validated before reading. bit0 gates 70 weights onto 69 shapes; per-eye gaze comes from the poses when valid. Pupil is deliberately not written because upstream fakes 5mm.",
           "usage": "1. VD Streamer 1.30+ with face forwarding on. 2. Quit VRCFaceTracking. 3. Enable the module and restart the engine. 4. Untested: pose frame, high FaceFlags bits, confidence semantics."
+        }
+      }
+    },
+    {
+      "id": "com.fgbbridge.alxr-local",
+      "name": "ALXR (OpenXR Local)",
+      "author": {
+        "name": "Aqamoe (光水)",
+        "url": "https://github.com/Aqamoe"
+      },
+      "summary": "ALXR 本地模式：自建 headless OpenXR 会话读 FB/HTC/EXT 面捕扩展，不需要 VRCFT。",
+      "description": "通过 libalxr 的 C ABI 建无窗口 OpenXR 会话，读当前运行时的面部/眼动扩展。厂商与第三方头文件不入库，只声明最小原型并注明依据版本、运行时动态加载；CI 在无 SDK 环境下靠适配层 stub 构建测试。未确认字段不置属性位。",
+      "usage": "1. 需要可用 OpenXR 运行时与 ALXR 串流端。2. 关闭 VRCFaceTracking。3. 设为启动并重启引擎。4. 未验证：扩展可用性、真机极化。",
+      "homepage": "https://github.com/Aqamoe/FGB-ALXRModule",
+      "repo": "Aqamoe/FGB-ALXRModule",
+      "license": "Apache-2.0",
+      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-ALXRModule@main/module/alxr-local/icon.svg",
+      "tags": [
+        "alxr",
+        "openxr",
+        "quest",
+        "pico",
+        "face-tracking",
+        "untested",
+        "experimental"
+      ],
+      "capabilities": [
+        "expression",
+        "eyes"
+      ],
+      "defaultRole": "expression",
+      "requires": {
+        "abi": 2,
+        "minHostVersion": "1.0.8",
+        "os": [
+          "windows"
+        ],
+        "arch": [
+          "x64"
+        ]
+      },
+      "channel": "stable",
+      "featured": false,
+      "verified": false,
+      "archived": false,
+      "stats": {
+        "downloads": 4,
+        "stars": 0
+      },
+      "publishedAt": "2026-11-02T13:03:50Z",
+      "updatedAt": "2026-11-19T19:15:17Z",
+      "latest": {
+        "version": "0.1.0",
+        "channel": "stable",
+        "publishedAt": "2026-11-02T13:03:50Z",
+        "fileName": "alxr-local-0.1.0.zip",
+        "downloadUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/download/v0.1.0/alxr-local-0.1.0.zip",
+        "size": 148866,
+        "sha256": "bee2e0be0f90a06ff9c475c358781d5327f5dfd11eb4c312469844f953383366",
+        "abiVersion": 2,
+        "downloads": 4,
+        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-ALXRModule/commits/v0.1.0",
+        "releaseUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/tag/v0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "channel": "stable",
+          "publishedAt": "2026-11-02T13:03:50Z",
+          "fileName": "alxr-local-0.1.0.zip",
+          "downloadUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/download/v0.1.0/alxr-local-0.1.0.zip",
+          "size": 148866,
+          "sha256": "bee2e0be0f90a06ff9c475c358781d5327f5dfd11eb4c312469844f953383366",
+          "abiVersion": 2,
+          "downloads": 4,
+          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-ALXRModule/commits/v0.1.0",
+          "releaseUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/tag/v0.1.0"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "summary": "ALXR local mode: a headless OpenXR session reading FB/HTC/EXT face extensions — no VRCFT.",
+          "description": "Builds a windowless OpenXR session through libalxr's C ABI and reads the active runtime's face and eye extensions. No vendor or third-party headers are vendored, only minimal prototypes with their reference version loaded at runtime, and CI builds against an adapter stub where no SDK exists. Unconfirmed fields never set attribute bits.",
+          "usage": "1. Needs a working OpenXR runtime and an ALXR client. 2. Quit VRCFaceTracking. 3. Enable the module and restart the engine. 4. Untested: extension availability, on-hardware polarity."
         }
       }
     },
@@ -642,90 +726,6 @@
           "summary": "ALVR eye/face tracking straight over UDP — no VRCFT needed.",
           "description": "Reads ALVR server's VRCFT-compatible packets on port 41463: an 8-byte ASCII prefix followed by little-endian floats (EyesQuat / CombQuat / Face2Fb / FacePico / EyesHtc / LipHtc). Field lengths were checked against ALVR's sending side, so where the older receiver disagrees (FacePico is 52 values, the receiver reads 72) this follows the sender and never invents the extra bytes. No injection, no admin rights.",
           "usage": "1. In ALVR's settings set Eye and face tracking to VRCFaceTracking. 2. Quit VRCFaceTracking — it uses the same UDP port. 3. Enable ALVR as a startup instance and restart the engine. 4. Untested: eye polarity and smoothing aren't device-verified; include your ALVR version and headset when reporting issues."
-        }
-      }
-    },
-    {
-      "id": "com.fgbbridge.alxr-local",
-      "name": "ALXR (OpenXR Local)",
-      "author": {
-        "name": "Aqamoe (光水)",
-        "url": "https://github.com/Aqamoe"
-      },
-      "summary": "ALXR 本地模式：自建 headless OpenXR 会话读 FB/HTC/EXT 面捕扩展，不需要 VRCFT。",
-      "description": "通过 libalxr 的 C ABI 建无窗口 OpenXR 会话，读当前运行时的面部/眼动扩展。厂商与第三方头文件不入库，只声明最小原型并注明依据版本、运行时动态加载；CI 在无 SDK 环境下靠适配层 stub 构建测试。未确认字段不置属性位。",
-      "usage": "1. 需要可用 OpenXR 运行时与 ALXR 串流端。2. 关闭 VRCFaceTracking。3. 设为启动并重启引擎。4. 未验证：扩展可用性、真机极化。",
-      "homepage": "https://github.com/Aqamoe/FGB-ALXRModule",
-      "repo": "Aqamoe/FGB-ALXRModule",
-      "license": "Apache-2.0",
-      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-ALXRModule@main/module/alxr-local/icon.svg",
-      "tags": [
-        "alxr",
-        "openxr",
-        "quest",
-        "pico",
-        "face-tracking",
-        "untested",
-        "experimental"
-      ],
-      "capabilities": [
-        "expression",
-        "eyes"
-      ],
-      "defaultRole": "expression",
-      "requires": {
-        "abi": 2,
-        "minHostVersion": "1.0.8",
-        "os": [
-          "windows"
-        ],
-        "arch": [
-          "x64"
-        ]
-      },
-      "channel": "stable",
-      "featured": false,
-      "verified": false,
-      "archived": false,
-      "stats": {
-        "downloads": 3,
-        "stars": 0
-      },
-      "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-11-19T19:15:17Z",
-      "latest": {
-        "version": "0.1.0",
-        "channel": "stable",
-        "publishedAt": "2026-11-02T13:03:50Z",
-        "fileName": "alxr-local-0.1.0.zip",
-        "downloadUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/download/v0.1.0/alxr-local-0.1.0.zip",
-        "size": 148866,
-        "sha256": "bee2e0be0f90a06ff9c475c358781d5327f5dfd11eb4c312469844f953383366",
-        "abiVersion": 2,
-        "downloads": 3,
-        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-ALXRModule/commits/v0.1.0",
-        "releaseUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/tag/v0.1.0"
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "channel": "stable",
-          "publishedAt": "2026-11-02T13:03:50Z",
-          "fileName": "alxr-local-0.1.0.zip",
-          "downloadUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/download/v0.1.0/alxr-local-0.1.0.zip",
-          "size": 148866,
-          "sha256": "bee2e0be0f90a06ff9c475c358781d5327f5dfd11eb4c312469844f953383366",
-          "abiVersion": 2,
-          "downloads": 3,
-          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-ALXRModule/commits/v0.1.0",
-          "releaseUrl": "https://github.com/Aqamoe/FGB-ALXRModule/releases/tag/v0.1.0"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "summary": "ALXR local mode: a headless OpenXR session reading FB/HTC/EXT face extensions — no VRCFT.",
-          "description": "Builds a windowless OpenXR session through libalxr's C ABI and reads the active runtime's face and eye extensions. No vendor or third-party headers are vendored, only minimal prototypes with their reference version loaded at runtime, and CI builds against an adapter stub where no SDK exists. Unconfirmed fields never set attribute bits.",
-          "usage": "1. Needs a working OpenXR runtime and an ALXR client. 2. Quit VRCFaceTracking. 3. Enable the module and restart the engine. 4. Untested: extension availability, on-hardware polarity."
         }
       }
     },
