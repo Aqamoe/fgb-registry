@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T09:44:55.397Z",
+  "generatedAt": "2026-12-13T04:39:23.228Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -50,7 +50,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 154,
+        "downloads": 162,
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
@@ -64,7 +64,7 @@
         "size": 99102,
         "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
         "abiVersion": 2,
-        "downloads": 154,
+        "downloads": 162,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
       },
@@ -78,7 +78,7 @@
           "size": 99102,
           "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
           "abiVersion": 2,
-          "downloads": 154,
+          "downloads": 162,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
         },
@@ -144,7 +144,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 67,
+        "downloads": 78,
         "stars": 1
       },
       "publishedAt": "2026-12-07T18:37:07Z",
@@ -158,7 +158,7 @@
         "size": 99677,
         "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
         "abiVersion": 2,
-        "downloads": 63,
+        "downloads": 74,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
       },
@@ -172,7 +172,7 @@
           "size": 99677,
           "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
           "abiVersion": 2,
-          "downloads": 63,
+          "downloads": 74,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
         },
@@ -243,7 +243,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 13,
+        "downloads": 15,
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:11Z",
@@ -257,7 +257,7 @@
         "size": 177031,
         "sha256": "bb2a194c7f5203ef1fc26df9d39e57c2fd1da88740416010403ed536cf26d1d9",
         "abiVersion": 2,
-        "downloads": 3,
+        "downloads": 5,
         "notes": "## What's Changed\n* chore: 升级 SDK 到 1.2.0 by @github-actions[bot] in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.1...v0.1.4",
         "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.4"
       },
@@ -271,7 +271,7 @@
           "size": 177031,
           "sha256": "bb2a194c7f5203ef1fc26df9d39e57c2fd1da88740416010403ed536cf26d1d9",
           "abiVersion": 2,
-          "downloads": 3,
+          "downloads": 5,
           "notes": "## What's Changed\n* chore: 升级 SDK 到 1.2.0 by @github-actions[bot] in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.1...v0.1.4",
           "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.4"
         },
@@ -307,6 +307,91 @@
           "summary": "Steam Link eye and face tracking on Meta Quest, read straight from its OSC forwarder.",
           "description": "Reads OSC forwarded by the local Steam Link PC client (UDP 9015, bound to 127.0.0.1 only). 56 /sl/xrfb/facew addresses map onto Unified Expressions; EyesClosedL/R plus LidTightener drive openness; /sl/eyeTrackedGazePoint turns out to be a **3-float 3D gaze point**, not a 2D screen point, so it is normalised into a -Z-forward ray and FGB_ATTR_POINT_VIEWPORT is never set. Valve documents none of this: the fields are reverse-engineered, and 'splitting' arrives as several independently parseable bundles reassembled per address.",
           "usage": "1. In Steam Link enable eye/face tracking and allow the VRCFT data format. 2. Quit VRCFaceTracking (same port). 3. Enable the module; give gaze to the render channel and eyes to the avatar. 4. Untested: the gaze point's absolute frame and units, the facew value range, facec semantics and the Tongue extension all need hardware verification."
+        }
+      }
+    },
+    {
+      "id": "com.fgbbridge.babble",
+      "name": "Project Babble",
+      "author": {
+        "name": "Aqamoe (光水)",
+        "url": "https://github.com/Aqamoe"
+      },
+      "summary": "Project Babble / Baballonia 摄像头面捕，直接读 OSC，不需要 VRCFT。",
+      "description": "接收 Baballonia 的 OSC over UDP 输出（默认 127.0.0.1:8888），支持单消息与 #bundle 分包。45 条面部地址映射到 Unified Expressions；眼通道是 Baballonia 独有的 PascalCase /LeftEyeX、/LeftEyeY、/LeftEyeLid 等 6 条。归档的 VRCFT-Babble 并不发送这些眼地址，因此本模块以活跃上游 Baballonia 为准，风险已在仓库 README 说明。头姿与瞳孔不提供。",
+      "usage": "1. 在 Baballonia 里启用 VRCFT / OSC 输出，目标填本机地址与端口 8888。2. 关闭 VRCFaceTracking 避免抢端口。3. 在「模块」页设为启动并重启引擎。4. 未验证：眼动地址的极化仅由代码推断，gaze 置信度压到 0.5，请真机确认。",
+      "homepage": "https://github.com/Aqamoe/FGB-BabbleModule",
+      "repo": "Aqamoe/FGB-BabbleModule",
+      "license": "Apache-2.0",
+      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-BabbleModule@main/module/icon.svg",
+      "tags": [
+        "babble",
+        "baballonia",
+        "webcam",
+        "face-tracking",
+        "osc",
+        "udp",
+        "untested",
+        "experimental"
+      ],
+      "capabilities": [
+        "expression",
+        "eyes"
+      ],
+      "defaultRole": "expression",
+      "requires": {
+        "abi": 2,
+        "minHostVersion": "1.0.8",
+        "os": [
+          "windows"
+        ],
+        "arch": [
+          "x64"
+        ]
+      },
+      "channel": "stable",
+      "featured": false,
+      "verified": false,
+      "archived": false,
+      "stats": {
+        "downloads": 9,
+        "stars": 0
+      },
+      "publishedAt": "2026-11-02T11:16:19Z",
+      "updatedAt": "2026-11-19T19:15:22Z",
+      "latest": {
+        "version": "0.1.0",
+        "channel": "stable",
+        "publishedAt": "2026-11-02T11:16:19Z",
+        "fileName": "babble-0.1.0.zip",
+        "downloadUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/download/v0.1.0/babble-0.1.0.zip",
+        "size": 150526,
+        "sha256": "7d8b144837c35fe8bd93a17d3a2a7fec3f196ca25b639bcb105b3794359d3057",
+        "abiVersion": 2,
+        "downloads": 9,
+        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-BabbleModule/commits/v0.1.0",
+        "releaseUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/tag/v0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "channel": "stable",
+          "publishedAt": "2026-11-02T11:16:19Z",
+          "fileName": "babble-0.1.0.zip",
+          "downloadUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/download/v0.1.0/babble-0.1.0.zip",
+          "size": 150526,
+          "sha256": "7d8b144837c35fe8bd93a17d3a2a7fec3f196ca25b639bcb105b3794359d3057",
+          "abiVersion": 2,
+          "downloads": 9,
+          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-BabbleModule/commits/v0.1.0",
+          "releaseUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/tag/v0.1.0"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "summary": "Project Babble / Baballonia webcam tracking over OSC — no VRCFT needed.",
+          "description": "Reads Baballonia's OSC-over-UDP output (127.0.0.1:8888 by default) including #bundle splitting. 45 face addresses map onto Unified Expressions; the eye channel uses Baballonia's own PascalCase addresses (/LeftEyeX, /LeftEyeY, /LeftEyeLid, ...). The archived VRCFT-Babble module never sent those eye addresses, so this follows the active upstream and the risk is documented in the repo README. No head pose, no pupil.",
+          "usage": "1. Enable VRCFT / OSC output in Baballonia, pointed at this PC on port 8888. 2. Quit VRCFaceTracking (same port). 3. Enable the module and restart the engine. 4. Untested: eye address polarity is inferred from code only, confidence capped at 0.5 — please confirm on hardware."
         }
       }
     },
@@ -395,6 +480,89 @@
       }
     },
     {
+      "id": "com.fgbbridge.ifacialmocap",
+      "name": "iFacialMocap",
+      "author": {
+        "name": "Aqamoe (光水)",
+        "url": "https://github.com/Aqamoe"
+      },
+      "summary": "iFacialMocap（iPhone）面捕，直接读 UDP 文本流并自动回握手包，不需要 VRCFT。",
+      "description": "接收 iFacialMocap App 发到本机 49983 端口的 ASCII 数据报，输出 Unified Expressions 表情、睁眼度与逐眼方向。上游按镜像视角命名，`*_L` 对应我们的右侧，模块在写映射表之前先归一到统一口径；收到来源地址后会按协议回一次握手包。52 个 ARKit 系数走通用映射，眼动角度存在时用真实角度覆盖方向。不注入进程，也不需要管理员权限。**本模块为社区未验证实现**。",
+      "usage": "1. iPhone 与 PC 在同一 WiFi，在 iFacialMocap 里填 PC 的局域网 IP，端口 49983。2. 关闭 VRCFaceTracking：它和本模块抢同一个端口。3. 在「模块」页把 iFacialMocap 设为启动并重启引擎；卡片应提示「已向 <IP> 回握手包」。4. 未验证：特别请确认真眨左眼时动的是哪一路的睁眼度，反了请提 issue。",
+      "homepage": "https://github.com/Aqamoe/FGB-iFacialMocapModule",
+      "repo": "Aqamoe/FGB-iFacialMocapModule",
+      "license": "Apache-2.0",
+      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-iFacialMocapModule@main/module/icon.svg",
+      "tags": [
+        "ifacialmocap",
+        "iphone",
+        "face-tracking",
+        "udp",
+        "untested",
+        "experimental"
+      ],
+      "capabilities": [
+        "expression",
+        "eyes"
+      ],
+      "defaultRole": "expression",
+      "requires": {
+        "abi": 2,
+        "minHostVersion": "1.0.8",
+        "os": [
+          "windows"
+        ],
+        "arch": [
+          "x64"
+        ]
+      },
+      "channel": "stable",
+      "featured": false,
+      "verified": false,
+      "archived": false,
+      "stats": {
+        "downloads": 5,
+        "stars": 0
+      },
+      "publishedAt": "2026-11-02T09:34:11Z",
+      "updatedAt": "2026-11-19T19:15:47Z",
+      "latest": {
+        "version": "0.1.0",
+        "channel": "stable",
+        "publishedAt": "2026-11-02T09:34:11Z",
+        "fileName": "ifacialmocap-0.1.0.zip",
+        "downloadUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/download/v0.1.0/ifacialmocap-0.1.0.zip",
+        "size": 158352,
+        "sha256": "1fe772f1f3096a02d0827766c8db1bcc2f7930702d33f61e19953f5fdfc427b0",
+        "abiVersion": 2,
+        "downloads": 5,
+        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-iFacialMocapModule/commits/v0.1.0",
+        "releaseUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/tag/v0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "channel": "stable",
+          "publishedAt": "2026-11-02T09:34:11Z",
+          "fileName": "ifacialmocap-0.1.0.zip",
+          "downloadUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/download/v0.1.0/ifacialmocap-0.1.0.zip",
+          "size": 158352,
+          "sha256": "1fe772f1f3096a02d0827766c8db1bcc2f7930702d33f61e19953f5fdfc427b0",
+          "abiVersion": 2,
+          "downloads": 5,
+          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-iFacialMocapModule/commits/v0.1.0",
+          "releaseUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/tag/v0.1.0"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "summary": "iFacialMocap (iPhone) over UDP, handshake included — no VRCFT needed.",
+          "description": "Reads iFacialMocap's ASCII UDP stream on port 49983 and outputs Unified Expressions shapes, eye openness and per-eye gaze. The source names its shapes mirrored (`*_L` is our right side), so the module normalises that before mapping, and replies with the protocol handshake once a sender appears. 52 ARKit coefficients go through the shared table; real eye angles override the inferred direction when present. **Community-untested.**",
+          "usage": "1. Put the iPhone and PC on the same Wi-Fi and point iFacialMocap at this PC's LAN address (port 49983). 2. Quit VRCFaceTracking — same port. 3. Enable iFacialMocap as a startup instance and restart the engine; the card should report the handshake reply. 4. Untested: check which eye's openness moves when you blink your left eye, and file an issue if it's flipped."
+        }
+      }
+    },
+    {
       "id": "com.fgbbridge.alxr-local",
       "name": "ALXR (OpenXR Local)",
       "author": {
@@ -475,89 +643,6 @@
           "summary": "ALXR local mode: a headless OpenXR session reading FB/HTC/EXT face extensions — no VRCFT.",
           "description": "Builds a windowless OpenXR session through libalxr's C ABI and reads the active runtime's face and eye extensions. No vendor or third-party headers are vendored, only minimal prototypes with their reference version loaded at runtime, and CI builds against an adapter stub where no SDK exists. Unconfirmed fields never set attribute bits.",
           "usage": "1. Needs a working OpenXR runtime and an ALXR client. 2. Quit VRCFaceTracking. 3. Enable the module and restart the engine. 4. Untested: extension availability, on-hardware polarity."
-        }
-      }
-    },
-    {
-      "id": "com.fgbbridge.ifacialmocap",
-      "name": "iFacialMocap",
-      "author": {
-        "name": "Aqamoe (光水)",
-        "url": "https://github.com/Aqamoe"
-      },
-      "summary": "iFacialMocap（iPhone）面捕，直接读 UDP 文本流并自动回握手包，不需要 VRCFT。",
-      "description": "接收 iFacialMocap App 发到本机 49983 端口的 ASCII 数据报，输出 Unified Expressions 表情、睁眼度与逐眼方向。上游按镜像视角命名，`*_L` 对应我们的右侧，模块在写映射表之前先归一到统一口径；收到来源地址后会按协议回一次握手包。52 个 ARKit 系数走通用映射，眼动角度存在时用真实角度覆盖方向。不注入进程，也不需要管理员权限。**本模块为社区未验证实现**。",
-      "usage": "1. iPhone 与 PC 在同一 WiFi，在 iFacialMocap 里填 PC 的局域网 IP，端口 49983。2. 关闭 VRCFaceTracking：它和本模块抢同一个端口。3. 在「模块」页把 iFacialMocap 设为启动并重启引擎；卡片应提示「已向 <IP> 回握手包」。4. 未验证：特别请确认真眨左眼时动的是哪一路的睁眼度，反了请提 issue。",
-      "homepage": "https://github.com/Aqamoe/FGB-iFacialMocapModule",
-      "repo": "Aqamoe/FGB-iFacialMocapModule",
-      "license": "Apache-2.0",
-      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-iFacialMocapModule@main/module/icon.svg",
-      "tags": [
-        "ifacialmocap",
-        "iphone",
-        "face-tracking",
-        "udp",
-        "untested",
-        "experimental"
-      ],
-      "capabilities": [
-        "expression",
-        "eyes"
-      ],
-      "defaultRole": "expression",
-      "requires": {
-        "abi": 2,
-        "minHostVersion": "1.0.8",
-        "os": [
-          "windows"
-        ],
-        "arch": [
-          "x64"
-        ]
-      },
-      "channel": "stable",
-      "featured": false,
-      "verified": false,
-      "archived": false,
-      "stats": {
-        "downloads": 4,
-        "stars": 0
-      },
-      "publishedAt": "2026-11-02T09:34:11Z",
-      "updatedAt": "2026-11-19T19:15:47Z",
-      "latest": {
-        "version": "0.1.0",
-        "channel": "stable",
-        "publishedAt": "2026-11-02T09:34:11Z",
-        "fileName": "ifacialmocap-0.1.0.zip",
-        "downloadUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/download/v0.1.0/ifacialmocap-0.1.0.zip",
-        "size": 158352,
-        "sha256": "1fe772f1f3096a02d0827766c8db1bcc2f7930702d33f61e19953f5fdfc427b0",
-        "abiVersion": 2,
-        "downloads": 4,
-        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-iFacialMocapModule/commits/v0.1.0",
-        "releaseUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/tag/v0.1.0"
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "channel": "stable",
-          "publishedAt": "2026-11-02T09:34:11Z",
-          "fileName": "ifacialmocap-0.1.0.zip",
-          "downloadUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/download/v0.1.0/ifacialmocap-0.1.0.zip",
-          "size": 158352,
-          "sha256": "1fe772f1f3096a02d0827766c8db1bcc2f7930702d33f61e19953f5fdfc427b0",
-          "abiVersion": 2,
-          "downloads": 4,
-          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-iFacialMocapModule/commits/v0.1.0",
-          "releaseUrl": "https://github.com/Aqamoe/FGB-iFacialMocapModule/releases/tag/v0.1.0"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "summary": "iFacialMocap (iPhone) over UDP, handshake included — no VRCFT needed.",
-          "description": "Reads iFacialMocap's ASCII UDP stream on port 49983 and outputs Unified Expressions shapes, eye openness and per-eye gaze. The source names its shapes mirrored (`*_L` is our right side), so the module normalises that before mapping, and replies with the protocol handshake once a sender appears. 52 ARKit coefficients go through the shared table; real eye angles override the inferred direction when present. **Community-untested.**",
-          "usage": "1. Put the iPhone and PC on the same Wi-Fi and point iFacialMocap at this PC's LAN address (port 49983). 2. Quit VRCFaceTracking — same port. 3. Enable iFacialMocap as a startup instance and restart the engine; the card should report the handshake reply. 4. Untested: check which eye's openness moves when you blink your left eye, and file an issue if it's flipped."
         }
       }
     },
@@ -1313,91 +1398,6 @@
           "summary": "PlayStation VR2 eye tracking over the local TCP 3364 toolkit bridge — no VRCFT.",
           "description": "Wire format restored from the upstream C# Marshal.SizeOf: 8-byte headers (u16 type, 2 padding, i32 length), padded handshake and result payloads, eye replies 76 bytes on v2 and 66 on v1. Upstream never reconnects and keeps serving stale frames, so this adds 0.5s→10s backoff with throttled warnings. The z polarity is unconfirmed: mapped as Unity +Z-forward with a fail-safe that drops rays outside the -Z half-space.",
           "usage": "1. Install the PSVR2 driver plus Toolkit DriverEx and enable eye tracking. 2. Quit VRCFaceTracking. 3. Enable the module and restart the engine. 4. Untested: polarity, concurrent connections, packets when tracking is lost."
-        }
-      }
-    },
-    {
-      "id": "com.fgbbridge.babble",
-      "name": "Project Babble",
-      "author": {
-        "name": "Aqamoe (光水)",
-        "url": "https://github.com/Aqamoe"
-      },
-      "summary": "Project Babble / Baballonia 摄像头面捕，直接读 OSC，不需要 VRCFT。",
-      "description": "接收 Baballonia 的 OSC over UDP 输出（默认 127.0.0.1:8888），支持单消息与 #bundle 分包。45 条面部地址映射到 Unified Expressions；眼通道是 Baballonia 独有的 PascalCase /LeftEyeX、/LeftEyeY、/LeftEyeLid 等 6 条。归档的 VRCFT-Babble 并不发送这些眼地址，因此本模块以活跃上游 Baballonia 为准，风险已在仓库 README 说明。头姿与瞳孔不提供。",
-      "usage": "1. 在 Baballonia 里启用 VRCFT / OSC 输出，目标填本机地址与端口 8888。2. 关闭 VRCFaceTracking 避免抢端口。3. 在「模块」页设为启动并重启引擎。4. 未验证：眼动地址的极化仅由代码推断，gaze 置信度压到 0.5，请真机确认。",
-      "homepage": "https://github.com/Aqamoe/FGB-BabbleModule",
-      "repo": "Aqamoe/FGB-BabbleModule",
-      "license": "Apache-2.0",
-      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-BabbleModule@main/module/icon.svg",
-      "tags": [
-        "babble",
-        "baballonia",
-        "webcam",
-        "face-tracking",
-        "osc",
-        "udp",
-        "untested",
-        "experimental"
-      ],
-      "capabilities": [
-        "expression",
-        "eyes"
-      ],
-      "defaultRole": "expression",
-      "requires": {
-        "abi": 2,
-        "minHostVersion": "1.0.8",
-        "os": [
-          "windows"
-        ],
-        "arch": [
-          "x64"
-        ]
-      },
-      "channel": "stable",
-      "featured": false,
-      "verified": false,
-      "archived": false,
-      "stats": {
-        "downloads": 3,
-        "stars": 0
-      },
-      "publishedAt": "2026-11-02T11:16:19Z",
-      "updatedAt": "2026-11-19T19:15:22Z",
-      "latest": {
-        "version": "0.1.0",
-        "channel": "stable",
-        "publishedAt": "2026-11-02T11:16:19Z",
-        "fileName": "babble-0.1.0.zip",
-        "downloadUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/download/v0.1.0/babble-0.1.0.zip",
-        "size": 150526,
-        "sha256": "7d8b144837c35fe8bd93a17d3a2a7fec3f196ca25b639bcb105b3794359d3057",
-        "abiVersion": 2,
-        "downloads": 3,
-        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-BabbleModule/commits/v0.1.0",
-        "releaseUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/tag/v0.1.0"
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "channel": "stable",
-          "publishedAt": "2026-11-02T11:16:19Z",
-          "fileName": "babble-0.1.0.zip",
-          "downloadUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/download/v0.1.0/babble-0.1.0.zip",
-          "size": 150526,
-          "sha256": "7d8b144837c35fe8bd93a17d3a2a7fec3f196ca25b639bcb105b3794359d3057",
-          "abiVersion": 2,
-          "downloads": 3,
-          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-BabbleModule/commits/v0.1.0",
-          "releaseUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/tag/v0.1.0"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "summary": "Project Babble / Baballonia webcam tracking over OSC — no VRCFT needed.",
-          "description": "Reads Baballonia's OSC-over-UDP output (127.0.0.1:8888 by default) including #bundle splitting. 45 face addresses map onto Unified Expressions; the eye channel uses Baballonia's own PascalCase addresses (/LeftEyeX, /LeftEyeY, /LeftEyeLid, ...). The archived VRCFT-Babble module never sent those eye addresses, so this follows the active upstream and the risk is documented in the repo README. No head pose, no pupil.",
-          "usage": "1. Enable VRCFT / OSC output in Baballonia, pointed at this PC on port 8888. 2. Quit VRCFaceTracking (same port). 3. Enable the module and restart the engine. 4. Untested: eye address polarity is inferred from code only, confidence capped at 0.5 — please confirm on hardware."
         }
       }
     },
