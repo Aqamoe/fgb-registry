@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T14:28:45.534Z",
+  "generatedAt": "2026-12-15T14:08:43.958Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -50,7 +50,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 174,
+        "downloads": 184,
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
@@ -64,7 +64,7 @@
         "size": 99102,
         "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
         "abiVersion": 2,
-        "downloads": 174,
+        "downloads": 184,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
       },
@@ -78,7 +78,7 @@
           "size": 99102,
           "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
           "abiVersion": 2,
-          "downloads": 174,
+          "downloads": 184,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
         },
@@ -144,7 +144,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 92,
+        "downloads": 97,
         "stars": 1
       },
       "publishedAt": "2026-12-07T18:37:07Z",
@@ -158,7 +158,7 @@
         "size": 99677,
         "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
         "abiVersion": 2,
-        "downloads": 87,
+        "downloads": 92,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
       },
@@ -172,7 +172,7 @@
           "size": 99677,
           "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
           "abiVersion": 2,
-          "downloads": 87,
+          "downloads": 92,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
         },
@@ -354,7 +354,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 9,
+        "downloads": 10,
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:19Z",
@@ -368,7 +368,7 @@
         "size": 150526,
         "sha256": "7d8b144837c35fe8bd93a17d3a2a7fec3f196ca25b639bcb105b3794359d3057",
         "abiVersion": 2,
-        "downloads": 9,
+        "downloads": 10,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-BabbleModule/commits/v0.1.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/tag/v0.1.0"
       },
@@ -382,7 +382,7 @@
           "size": 150526,
           "sha256": "7d8b144837c35fe8bd93a17d3a2a7fec3f196ca25b639bcb105b3794359d3057",
           "abiVersion": 2,
-          "downloads": 9,
+          "downloads": 10,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-BabbleModule/commits/v0.1.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-BabbleModule/releases/tag/v0.1.0"
         }
