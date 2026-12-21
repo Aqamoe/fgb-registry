@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T05:53:14.500Z",
+  "generatedAt": "2026-12-21T15:45:43.858Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -50,11 +50,11 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 220,
+        "downloads": 223,
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
-      "updatedAt": "2026-11-19T19:16:03Z",
+      "updatedAt": "2026-12-21T13:01:11Z",
       "latest": {
         "version": "0.2.0",
         "channel": "stable",
@@ -64,7 +64,7 @@
         "size": 99102,
         "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
         "abiVersion": 2,
-        "downloads": 220,
+        "downloads": 223,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
       },
@@ -78,7 +78,7 @@
           "size": 99102,
           "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
           "abiVersion": 2,
-          "downloads": 220,
+          "downloads": 223,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
         },
@@ -144,11 +144,11 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 147,
+        "downloads": 152,
         "stars": 1
       },
       "publishedAt": "2026-12-07T18:37:07Z",
-      "updatedAt": "2026-12-07T18:42:20Z",
+      "updatedAt": "2026-12-21T13:06:34Z",
       "latest": {
         "version": "0.1.1",
         "channel": "stable",
@@ -158,7 +158,7 @@
         "size": 99677,
         "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
         "abiVersion": 2,
-        "downloads": 142,
+        "downloads": 147,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
       },
@@ -172,7 +172,7 @@
           "size": 99677,
           "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
           "abiVersion": 2,
-          "downloads": 142,
+          "downloads": 147,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
         },
@@ -247,7 +247,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:11Z",
-      "updatedAt": "2026-12-05T12:52:09Z",
+      "updatedAt": "2026-12-21T13:01:14Z",
       "latest": {
         "version": "0.1.4",
         "channel": "stable",
@@ -358,7 +358,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:19Z",
-      "updatedAt": "2026-11-19T19:15:22Z",
+      "updatedAt": "2026-12-21T13:00:44Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -442,7 +442,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:44Z",
-      "updatedAt": "2026-11-19T19:11:24Z",
+      "updatedAt": "2026-12-21T13:01:20Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -525,7 +525,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:34:11Z",
-      "updatedAt": "2026-11-19T19:15:47Z",
+      "updatedAt": "2026-12-21T13:01:23Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -609,7 +609,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-11-19T19:15:17Z",
+      "updatedAt": "2026-12-21T13:00:41Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -693,7 +693,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:34:05Z",
-      "updatedAt": "2026-11-19T19:15:57Z",
+      "updatedAt": "2026-12-21T13:01:03Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -777,7 +777,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:43Z",
-      "updatedAt": "2026-11-19T18:56:36Z",
+      "updatedAt": "2026-12-21T13:00:38Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -862,7 +862,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-11-19T19:15:17Z",
+      "updatedAt": "2026-12-21T13:00:41Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -945,7 +945,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:35:19Z",
-      "updatedAt": "2026-11-19T19:15:27Z",
+      "updatedAt": "2026-12-21T13:00:47Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1029,7 +1029,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T10:30:51Z",
-      "updatedAt": "2026-11-19T19:15:32Z",
+      "updatedAt": "2026-12-21T13:00:50Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1113,7 +1113,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:58Z",
-      "updatedAt": "2026-11-19T19:15:38Z",
+      "updatedAt": "2026-12-21T13:00:53Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1197,7 +1197,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:52Z",
-      "updatedAt": "2026-11-19T19:15:43Z",
+      "updatedAt": "2026-12-21T13:00:56Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1281,7 +1281,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:39:10Z",
-      "updatedAt": "2026-11-19T19:15:52Z",
+      "updatedAt": "2026-12-21T13:00:59Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1364,7 +1364,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:46Z",
-      "updatedAt": "2026-11-19T19:13:13Z",
+      "updatedAt": "2026-12-21T13:01:08Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1447,7 +1447,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:21Z",
-      "updatedAt": "2026-11-19T19:12:22Z",
+      "updatedAt": "2026-12-21T13:01:17Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
