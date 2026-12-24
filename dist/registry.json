@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T06:22:15.635Z",
+  "generatedAt": "2026-12-24T18:55:20.984Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -50,7 +50,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 234,
+        "downloads": 241,
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
@@ -64,7 +64,7 @@
         "size": 99102,
         "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
         "abiVersion": 2,
-        "downloads": 234,
+        "downloads": 241,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
       },
@@ -78,7 +78,7 @@
           "size": 99102,
           "sha256": "19fd484800ee75cd12d58c0ebbcfd5d254e448b67cacf1059b9385544bed80f0",
           "abiVersion": 2,
-          "downloads": 234,
+          "downloads": 241,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PicoFaceModule/compare/v0.1.0...v0.2.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PicoFaceModule/releases/tag/v0.2.0"
         },
@@ -144,7 +144,7 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 168,
+        "downloads": 176,
         "stars": 1
       },
       "publishedAt": "2026-12-07T18:37:07Z",
@@ -158,7 +158,7 @@
         "size": 99677,
         "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
         "abiVersion": 2,
-        "downloads": 163,
+        "downloads": 171,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
       },
@@ -172,7 +172,7 @@
           "size": 99677,
           "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
           "abiVersion": 2,
-          "downloads": 163,
+          "downloads": 171,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
         },
@@ -243,7 +243,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 19,
+        "downloads": 20,
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:11Z",
@@ -257,7 +257,7 @@
         "size": 177031,
         "sha256": "bb2a194c7f5203ef1fc26df9d39e57c2fd1da88740416010403ed536cf26d1d9",
         "abiVersion": 2,
-        "downloads": 9,
+        "downloads": 10,
         "notes": "## What's Changed\n* chore: 升级 SDK 到 1.2.0 by @github-actions[bot] in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.1...v0.1.4",
         "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.4"
       },
@@ -271,7 +271,7 @@
           "size": 177031,
           "sha256": "bb2a194c7f5203ef1fc26df9d39e57c2fd1da88740416010403ed536cf26d1d9",
           "abiVersion": 2,
-          "downloads": 9,
+          "downloads": 10,
           "notes": "## What's Changed\n* chore: 升级 SDK 到 1.2.0 by @github-actions[bot] in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n## New Contributors\n* @github-actions[bot] made their first contribution in https://github.com/Aqamoe/FGB-SteamLinkModule/pull/1\n\n**Full Changelog**: https://github.com/Aqamoe/FGB-SteamLinkModule/compare/v0.1.1...v0.1.4",
           "releaseUrl": "https://github.com/Aqamoe/FGB-SteamLinkModule/releases/tag/v0.1.4"
         },
@@ -438,7 +438,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 8,
+        "downloads": 9,
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:44Z",
@@ -452,7 +452,7 @@
         "size": 88636,
         "sha256": "e3720768c389352f7b484477cfa6a57073f390dd42825cfe79067ceec75eb5e5",
         "abiVersion": 2,
-        "downloads": 8,
+        "downloads": 9,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-VirtualDesktopModule/commits/v0.1.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-VirtualDesktopModule/releases/tag/v0.1.0"
       },
@@ -466,7 +466,7 @@
           "size": 88636,
           "sha256": "e3720768c389352f7b484477cfa6a57073f390dd42825cfe79067ceec75eb5e5",
           "abiVersion": 2,
-          "downloads": 8,
+          "downloads": 9,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-VirtualDesktopModule/commits/v0.1.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-VirtualDesktopModule/releases/tag/v0.1.0"
         }
@@ -563,6 +563,90 @@
       }
     },
     {
+      "id": "com.fgbbridge.meowface",
+      "name": "MeowFace",
+      "author": {
+        "name": "Aqamoe (光水)",
+        "url": "https://github.com/Aqamoe"
+      },
+      "summary": "MeowFace 手机面捕，直接读它发出的 UDP JSON，不需要 VRCFT。",
+      "description": "直接接收 MeowFace App 发到本机 12345 端口的 UDP JSON，输出 Unified Expressions 表情、睁眼度与逐眼方向。49 个 ARKit 风格系数按通用表映射，MeowFace 特有的近似项（微笑同时喂 CheekSquint、Dimple 等）单独列出。不注入任何进程，也不需要管理员权限。**本模块为社区未验证实现**，真机验收仍在进行。",
+      "usage": "1. 手机装好 MeowFace，在 App 里填这台 PC 的局域网 IP，端口默认 12345。2. 关闭 VRCFaceTracking：它和本模块抢同一个端口。3. 在「模块」页把 MeowFace 设为启动（角色 expression + eyes）并重启引擎。4. 未验证：请在 issue 里附手机型号、MeowFace 版本与现象，尤其是左右眼极化是否正确。",
+      "homepage": "https://github.com/Aqamoe/FGB-MeowFaceModule",
+      "repo": "Aqamoe/FGB-MeowFaceModule",
+      "license": "Apache-2.0",
+      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-MeowFaceModule@main/module/icon.svg",
+      "tags": [
+        "meowface",
+        "android",
+        "ios",
+        "face-tracking",
+        "udp",
+        "untested",
+        "experimental"
+      ],
+      "capabilities": [
+        "expression",
+        "eyes"
+      ],
+      "defaultRole": "expression",
+      "requires": {
+        "abi": 2,
+        "minHostVersion": "1.0.8",
+        "os": [
+          "windows"
+        ],
+        "arch": [
+          "x64"
+        ]
+      },
+      "channel": "stable",
+      "featured": false,
+      "verified": false,
+      "archived": false,
+      "stats": {
+        "downloads": 5,
+        "stars": 0
+      },
+      "publishedAt": "2026-11-02T09:34:05Z",
+      "updatedAt": "2026-12-21T13:01:03Z",
+      "latest": {
+        "version": "0.1.0",
+        "channel": "stable",
+        "publishedAt": "2026-11-02T09:34:05Z",
+        "fileName": "meowface-0.1.0.zip",
+        "downloadUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/download/v0.1.0/meowface-0.1.0.zip",
+        "size": 164162,
+        "sha256": "b5674783dafe7020d47e5a5f839bb801007362b01b2ba38282c1b2148db11df9",
+        "abiVersion": 2,
+        "downloads": 5,
+        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-MeowFaceModule/commits/v0.1.0",
+        "releaseUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/tag/v0.1.0"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "channel": "stable",
+          "publishedAt": "2026-11-02T09:34:05Z",
+          "fileName": "meowface-0.1.0.zip",
+          "downloadUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/download/v0.1.0/meowface-0.1.0.zip",
+          "size": 164162,
+          "sha256": "b5674783dafe7020d47e5a5f839bb801007362b01b2ba38282c1b2148db11df9",
+          "abiVersion": 2,
+          "downloads": 5,
+          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-MeowFaceModule/commits/v0.1.0",
+          "releaseUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/tag/v0.1.0"
+        }
+      ],
+      "i18n": {
+        "en": {
+          "summary": "MeowFace face tracking straight over UDP — no VRCFT needed.",
+          "description": "Reads MeowFace's UDP JSON stream on port 12345 and outputs Unified Expressions shapes, eye openness and per-eye gaze. 49 ARKit-style coefficients go through the shared mapping table; MeowFace's own approximations are listed separately. No process injection, no admin rights. **Community-untested** — hardware acceptance is still pending.",
+          "usage": "1. Point MeowFace on your phone at this PC's LAN address (port 12345). 2. Quit VRCFaceTracking — it fights this module for the same port. 3. Set MeowFace as a startup instance (expression + eyes) and restart the engine. 4. Untested: please file an issue with phone model, MeowFace version and what you saw, especially left/right eye polarity."
+        }
+      }
+    },
+    {
       "id": "com.fgbbridge.alxr-local",
       "name": "ALXR (OpenXR Local)",
       "author": {
@@ -643,90 +727,6 @@
           "summary": "ALXR local mode: a headless OpenXR session reading FB/HTC/EXT face extensions — no VRCFT.",
           "description": "Builds a windowless OpenXR session through libalxr's C ABI and reads the active runtime's face and eye extensions. No vendor or third-party headers are vendored, only minimal prototypes with their reference version loaded at runtime, and CI builds against an adapter stub where no SDK exists. Unconfirmed fields never set attribute bits.",
           "usage": "1. Needs a working OpenXR runtime and an ALXR client. 2. Quit VRCFaceTracking. 3. Enable the module and restart the engine. 4. Untested: extension availability, on-hardware polarity."
-        }
-      }
-    },
-    {
-      "id": "com.fgbbridge.meowface",
-      "name": "MeowFace",
-      "author": {
-        "name": "Aqamoe (光水)",
-        "url": "https://github.com/Aqamoe"
-      },
-      "summary": "MeowFace 手机面捕，直接读它发出的 UDP JSON，不需要 VRCFT。",
-      "description": "直接接收 MeowFace App 发到本机 12345 端口的 UDP JSON，输出 Unified Expressions 表情、睁眼度与逐眼方向。49 个 ARKit 风格系数按通用表映射，MeowFace 特有的近似项（微笑同时喂 CheekSquint、Dimple 等）单独列出。不注入任何进程，也不需要管理员权限。**本模块为社区未验证实现**，真机验收仍在进行。",
-      "usage": "1. 手机装好 MeowFace，在 App 里填这台 PC 的局域网 IP，端口默认 12345。2. 关闭 VRCFaceTracking：它和本模块抢同一个端口。3. 在「模块」页把 MeowFace 设为启动（角色 expression + eyes）并重启引擎。4. 未验证：请在 issue 里附手机型号、MeowFace 版本与现象，尤其是左右眼极化是否正确。",
-      "homepage": "https://github.com/Aqamoe/FGB-MeowFaceModule",
-      "repo": "Aqamoe/FGB-MeowFaceModule",
-      "license": "Apache-2.0",
-      "icon": "https://cdn.jsdelivr.net/gh/Aqamoe/FGB-MeowFaceModule@main/module/icon.svg",
-      "tags": [
-        "meowface",
-        "android",
-        "ios",
-        "face-tracking",
-        "udp",
-        "untested",
-        "experimental"
-      ],
-      "capabilities": [
-        "expression",
-        "eyes"
-      ],
-      "defaultRole": "expression",
-      "requires": {
-        "abi": 2,
-        "minHostVersion": "1.0.8",
-        "os": [
-          "windows"
-        ],
-        "arch": [
-          "x64"
-        ]
-      },
-      "channel": "stable",
-      "featured": false,
-      "verified": false,
-      "archived": false,
-      "stats": {
-        "downloads": 4,
-        "stars": 0
-      },
-      "publishedAt": "2026-11-02T09:34:05Z",
-      "updatedAt": "2026-12-21T13:01:03Z",
-      "latest": {
-        "version": "0.1.0",
-        "channel": "stable",
-        "publishedAt": "2026-11-02T09:34:05Z",
-        "fileName": "meowface-0.1.0.zip",
-        "downloadUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/download/v0.1.0/meowface-0.1.0.zip",
-        "size": 164162,
-        "sha256": "b5674783dafe7020d47e5a5f839bb801007362b01b2ba38282c1b2148db11df9",
-        "abiVersion": 2,
-        "downloads": 4,
-        "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-MeowFaceModule/commits/v0.1.0",
-        "releaseUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/tag/v0.1.0"
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "channel": "stable",
-          "publishedAt": "2026-11-02T09:34:05Z",
-          "fileName": "meowface-0.1.0.zip",
-          "downloadUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/download/v0.1.0/meowface-0.1.0.zip",
-          "size": 164162,
-          "sha256": "b5674783dafe7020d47e5a5f839bb801007362b01b2ba38282c1b2148db11df9",
-          "abiVersion": 2,
-          "downloads": 4,
-          "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-MeowFaceModule/commits/v0.1.0",
-          "releaseUrl": "https://github.com/Aqamoe/FGB-MeowFaceModule/releases/tag/v0.1.0"
-        }
-      ],
-      "i18n": {
-        "en": {
-          "summary": "MeowFace face tracking straight over UDP — no VRCFT needed.",
-          "description": "Reads MeowFace's UDP JSON stream on port 12345 and outputs Unified Expressions shapes, eye openness and per-eye gaze. 49 ARKit-style coefficients go through the shared mapping table; MeowFace's own approximations are listed separately. No process injection, no admin rights. **Community-untested** — hardware acceptance is still pending.",
-          "usage": "1. Point MeowFace on your phone at this PC's LAN address (port 12345). 2. Quit VRCFaceTracking — it fights this module for the same port. 3. Set MeowFace as a startup instance (expression + eyes) and restart the engine. 4. Untested: please file an issue with phone model, MeowFace version and what you saw, especially left/right eye polarity."
         }
       }
     },
