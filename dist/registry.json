@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T05:58:40.381Z",
+  "generatedAt": "2026-12-27T13:36:24.802Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -438,7 +438,7 @@
       "verified": false,
       "archived": false,
       "stats": {
-        "downloads": 9,
+        "downloads": 10,
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:44Z",
@@ -452,7 +452,7 @@
         "size": 88636,
         "sha256": "e3720768c389352f7b484477cfa6a57073f390dd42825cfe79067ceec75eb5e5",
         "abiVersion": 2,
-        "downloads": 9,
+        "downloads": 10,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-VirtualDesktopModule/commits/v0.1.0",
         "releaseUrl": "https://github.com/Aqamoe/FGB-VirtualDesktopModule/releases/tag/v0.1.0"
       },
@@ -466,7 +466,7 @@
           "size": 88636,
           "sha256": "e3720768c389352f7b484477cfa6a57073f390dd42825cfe79067ceec75eb5e5",
           "abiVersion": 2,
-          "downloads": 9,
+          "downloads": 10,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-VirtualDesktopModule/commits/v0.1.0",
           "releaseUrl": "https://github.com/Aqamoe/FGB-VirtualDesktopModule/releases/tag/v0.1.0"
         }
