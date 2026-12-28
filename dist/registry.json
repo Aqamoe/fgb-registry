@@ -1,7 +1,7 @@
 {
   "$schema": "registry.schema.json",
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T22:27:16.673Z",
+  "generatedAt": "2026-12-28T22:41:39.640Z",
   "generator": "fgb-registry/2.0.0",
   "registry": {
     "title": "FaceGaze Bridge 模块库",
@@ -54,7 +54,7 @@
         "stars": 0
       },
       "publishedAt": "2026-10-31T08:56:27Z",
-      "updatedAt": "2026-12-21T13:01:11Z",
+      "updatedAt": "2026-12-28T11:13:23Z",
       "latest": {
         "version": "0.2.0",
         "channel": "stable",
@@ -144,11 +144,11 @@
       "verified": true,
       "archived": false,
       "stats": {
-        "downloads": 186,
+        "downloads": 187,
         "stars": 1
       },
       "publishedAt": "2026-12-07T18:37:07Z",
-      "updatedAt": "2026-12-21T13:06:34Z",
+      "updatedAt": "2026-12-28T11:16:27Z",
       "latest": {
         "version": "0.1.1",
         "channel": "stable",
@@ -158,7 +158,7 @@
         "size": 99677,
         "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
         "abiVersion": 2,
-        "downloads": 181,
+        "downloads": 182,
         "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
         "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
       },
@@ -172,7 +172,7 @@
           "size": 99677,
           "sha256": "ea14d70dd39fc5700014de927c29c9d56066ca912ee5af7ffc4ad38a3d08e689",
           "abiVersion": 2,
-          "downloads": 181,
+          "downloads": 182,
           "notes": "**Full Changelog**: https://github.com/Aqamoe/FGB-PICOSpaceProModule/compare/v0.1.0...v0.1.1",
           "releaseUrl": "https://github.com/Aqamoe/FGB-PICOSpaceProModule/releases/tag/v0.1.1"
         },
@@ -247,7 +247,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:11Z",
-      "updatedAt": "2026-12-21T13:01:14Z",
+      "updatedAt": "2026-12-28T11:15:18Z",
       "latest": {
         "version": "0.1.4",
         "channel": "stable",
@@ -358,7 +358,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:16:19Z",
-      "updatedAt": "2026-12-21T13:00:44Z",
+      "updatedAt": "2026-12-28T11:14:25Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -442,7 +442,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:44Z",
-      "updatedAt": "2026-12-21T13:01:20Z",
+      "updatedAt": "2026-12-28T11:14:30Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -525,7 +525,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:34:11Z",
-      "updatedAt": "2026-12-21T13:01:23Z",
+      "updatedAt": "2026-12-28T11:21:13Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -609,7 +609,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:34:05Z",
-      "updatedAt": "2026-12-21T13:01:03Z",
+      "updatedAt": "2026-12-28T11:13:07Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -693,7 +693,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-12-21T13:00:41Z",
+      "updatedAt": "2026-12-28T11:13:32Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -777,7 +777,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T10:30:51Z",
-      "updatedAt": "2026-12-21T13:00:50Z",
+      "updatedAt": "2026-12-28T11:27:13Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -861,7 +861,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:43Z",
-      "updatedAt": "2026-12-21T13:00:38Z",
+      "updatedAt": "2026-12-28T11:15:18Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -946,7 +946,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T13:03:50Z",
-      "updatedAt": "2026-12-21T13:00:41Z",
+      "updatedAt": "2026-12-28T11:13:32Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1029,7 +1029,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:35:19Z",
-      "updatedAt": "2026-12-21T13:00:47Z",
+      "updatedAt": "2026-12-28T11:13:41Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1113,7 +1113,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:58Z",
-      "updatedAt": "2026-12-21T13:00:53Z",
+      "updatedAt": "2026-12-28T11:15:25Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1197,7 +1197,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T11:15:52Z",
-      "updatedAt": "2026-12-21T13:00:56Z",
+      "updatedAt": "2026-12-28T11:14:58Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1281,7 +1281,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T09:39:10Z",
-      "updatedAt": "2026-12-21T13:00:59Z",
+      "updatedAt": "2026-12-28T11:17:06Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1364,7 +1364,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:46Z",
-      "updatedAt": "2026-12-21T13:01:08Z",
+      "updatedAt": "2026-12-28T11:16:02Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
@@ -1447,7 +1447,7 @@
         "stars": 0
       },
       "publishedAt": "2026-11-02T12:34:21Z",
-      "updatedAt": "2026-12-21T13:01:17Z",
+      "updatedAt": "2026-12-28T11:22:36Z",
       "latest": {
         "version": "0.1.0",
         "channel": "stable",
